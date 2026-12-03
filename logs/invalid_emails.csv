@@ -1,0 +1,2 @@
+cust_id,full_name,email_addr,signup_date,user_status
+CST-003,Alice Vance,invalid-email-format,2023-03-05,inactive 
